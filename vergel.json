@@ -1,8 +1,0 @@
-{
-  "rewrites": [
-    {
-      "source": "/api/:path*",
-      "destination": "https://lumora-squad13-api.onrender.com/api/:path*"
-    }
-  ]
-}
