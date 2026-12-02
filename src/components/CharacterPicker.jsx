@@ -28,7 +28,7 @@ export default function CharacterPicker({ onSelect, disabled, activeId }) {
         <p role="status">Carregando personagens…</p>
       )}
       {state.status === "error" && (
-        <p role="alert">Não foi possível carregar os técnicos. Confira se a API está em execução na porta 8000 e tente novamente.</p>
+        <p role="alert">Não foi possível carregar os técnicos. Confira se a API está em execução e se o endereço do backend está configurado corretamente. Tente novamente.</p>
       )}
       {state.status === "ready" && !state.characters.length && (
         <p>Nenhum personagem disponível.</p>
