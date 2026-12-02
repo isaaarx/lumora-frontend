@@ -40,9 +40,6 @@ export default function CharacterPicker({ onSelect, disabled, activeId }) {
           disabled={disabled}
           onClick={() => onSelect(character.id)}
         >
-          <span className="avatar" aria-hidden="true">
-            {character.name.charAt(0)}
-          </span>
           <span>
             {character.name}
             {activeId === character.id && (
