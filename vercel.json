@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://lumora-squad13-api.onrender.com/api/:path*"
+      "destination": "https://lumora-squad13-api-mul7.onrender.com/api/:path*"
     }
   ]
 }
