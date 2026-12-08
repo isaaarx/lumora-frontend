@@ -21,7 +21,7 @@ export function Sources({ sources }) {
             >
               <strong>{source.title}</strong>
               <p className="source-meta">
-                {source.source_type === "article" ? "Artigo" : "Caso"} · ID{" "}
+                {{ article: "Artigo", case: "Caso", structured: "Consulta estruturada" }[source.source_type] ?? "Fonte"} · ID{" "}
                 {source.source_id}
                 {source.chunk_id && <> · Trecho {source.chunk_id}</>}
               </p>
